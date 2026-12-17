@@ -1,335 +1,108 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emilio Damonte — Diseñador freelance | Branding, web y contenido</title>
-<meta name="description" content="Diseñador freelance en Buenos Aires especializado en branding, diseño web, UX/UI y contenido para marcas de Argentina y del exterior.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230c0c0b'/%3E%3Ctext x='50' y='68' font-size='60' text-anchor='middle' fill='%23d8ff4f'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://api.fontshare.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="/language.js"></script>
+<title>Emilio Damonte — Creative &amp; Marketing Designer</title>
+<meta name="description" content="Selected campaigns, Framer websites, exhibition graphics and retail design by Emilio Damonte, a designer based in Buenos Aires and open to remote roles.">
+<link rel="canonical" href="https://emiliodamonte-portfolio.netlify.app/">
+<link rel="alternate" hreflang="en" href="https://emiliodamonte-portfolio.netlify.app/">
+<link rel="alternate" hreflang="es" href="https://emiliodamonte-portfolio.netlify.app/es/">
+<link rel="alternate" hreflang="x-default" href="https://emiliodamonte-portfolio.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://emiliodamonte-portfolio.netlify.app/">
+<meta property="og:site_name" content="Emilio Damonte">
+<meta property="og:title" content="Emilio Damonte — Creative &amp; Marketing Designer">
+<meta property="og:description" content="Selected campaigns, Framer websites, exhibition graphics and retail design by Emilio Damonte, a designer based in Buenos Aires and open to remote roles.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_AR">
+<meta property="og:image" content="https://emiliodamonte-portfolio.netlify.app/previews/index-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Emilio Damonte · Creative &amp; Marketing Designer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Emilio Damonte — Creative &amp; Marketing Designer">
+<meta name="twitter:description" content="Selected campaigns, Framer websites, exhibition graphics and retail design by Emilio Damonte, a designer based in Buenos Aires and open to remote roles.">
+<meta name="twitter:image" content="https://emiliodamonte-portfolio.netlify.app/previews/index-en.jpg">
+<meta name="twitter:image:alt" content="Emilio Damonte · Creative &amp; Marketing Designer">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://emiliodamonte-portfolio.netlify.app/#website", "url": "https://emiliodamonte-portfolio.netlify.app/", "name": "Emilio Damonte", "inLanguage": ["en", "es"], "creator": {"@id": "https://emiliodamonte-portfolio.netlify.app/#emilio"}}, {"@type": "Person", "@id": "https://emiliodamonte-portfolio.netlify.app/#emilio", "name": "Emilio Damonte", "url": "https://emiliodamonte-portfolio.netlify.app/", "jobTitle": "Creative & Marketing Designer", "sameAs": ["https://www.linkedin.com/in/emiliodamonte", "https://www.instagram.com/emidamonte_/"]}, {"@type": "ProfilePage", "@id": "https://emiliodamonte-portfolio.netlify.app/#page", "url": "https://emiliodamonte-portfolio.netlify.app/", "name": "Emilio Damonte — Creative & Marketing Designer", "description": "Selected campaigns, Framer websites, exhibition graphics and retail design by Emilio Damonte, a designer based in Buenos Aires and open to remote roles.", "inLanguage": "en", "image": "https://emiliodamonte-portfolio.netlify.app/previews/index-en.jpg", "isPartOf": {"@id": "https://emiliodamonte-portfolio.netlify.app/#website"}, "mainEntity": {"@id": "https://emiliodamonte-portfolio.netlify.app/#emilio"}}]}</script>
+<meta name="theme-color" content="#101115">
+<link rel="icon" type="image/svg+xml" href="/ed.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="/ed.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/type.css">
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/finish.css">
+<link rel="stylesheet" href="/bilingual.css">
+<script src="/main.js" defer></script>
 </head>
-<body>
-
-<a class="skip-link" href="#top">Saltar al contenido principal</a>
-
-<div class="progress" id="progress" aria-hidden="true"></div>
-
-<header id="header">
-  <a href="#top" class="logo" data-press>EMILIO DAMONTE <span>Diseño marcas de punta a punta</span></a>
-  <nav class="nav-links" aria-label="Navegación principal"><ul>
-    <li><a href="#trabajo" data-press>Trabajo</a></li>
-    <li><a href="#proceso" data-press>Proceso</a></li>
-    <li><a href="#contacto" data-press>Contacto</a></li>
-  </ul></nav>
-  <div class="status-chip"><span class="status-dot" aria-hidden="true"></span> Con lugar para un proyecto más</div>
-  <button class="menu-toggle" id="menuToggle" data-press aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
-    <span></span><span></span>
-  </button>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="name" href="#top"><svg class="symbol" viewBox="0 0 83 36" aria-hidden="true"><g transform="translate(15 2) skewX(-24)" fill="currentColor" fill-rule="evenodd"><path d="M0 0H32V7.5H10V12H30V19.5H10V24.5H32V32H0Z"/><path d="M35 0H51C72 0 72 32 51 32H35ZM45 8V24H50C59 24 59 8 50 8Z"/></g></svg>Emilio Damonte</a>
+<p class="place">Buenos Aires, Argentina <span>Open to remote roles</span></p><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="/downloads/Emilio-Damonte-CV-EN.pdf" download>Résumé <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1v16m-7-7 7 7 7-7M3 22h18"/></svg></a><a href="#contact">Contact <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a></nav><div class="locale" role="group" aria-label="Language"><a lang="en" hreflang="en" data-language="en" aria-label="English" href="/" aria-current="page">EN</a><span aria-hidden="true">/</span><a lang="es" hreflang="es" data-language="es" aria-label="Español" href="/es/">ES</a></div>
 </header>
+<main id="main"><div class="lead">
+<h1><span>Creative</span> <b>&amp;</b> <span>Marketing</span> <em>Designer.</em></h1>
+</div>
+<nav class="jump" id="work" aria-label="Selected work"><a href="#tuki">Tuki</a><a href="#alphacan">Alphacan</a><a href="#ewar">Ewar</a><a href="#mekano">Mekano</a><a href="#more-work">More work ↓</a></nav>
+<section class="bill" id="tuki" aria-label="Tuki campaigns">
+<div class="posters"><a class="zoom" href="/images/tuki-case/mascot-1200.webp" aria-label="Enlarge: A footballing Tuki mascot asks if Argentina coach Scaloni will call"><img width="1200" height="1500" fetchpriority="high" draggable="false" src="/images/tuki-case/mascot-1200.webp" srcset="/images/tuki-case/mascot-640.webp 640w, /images/tuki-case/mascot-1200.webp 1200w" sizes="(max-width:700px) 92vw, 36vw" alt="A footballing Tuki mascot asks if Argentina coach Scaloni will call"></a>
+<a class="zoom" href="/images/tuki-case/matchday-1200.webp" aria-label="Enlarge: Tuki box on an Argentina jersey for the World Cup kickoff"><img width="1200" height="1500" fetchpriority="high" draggable="false" src="/images/tuki-case/matchday-1200.webp" srcset="/images/tuki-case/matchday-640.webp 640w, /images/tuki-case/matchday-1200.webp 1200w" sizes="(max-width:700px) 92vw, 36vw" alt="Tuki box on an Argentina jersey for the World Cup kickoff"></a>
+<a class="zoom" href="/images/tuki-case/sticker-1200.webp" aria-label="Enlarge: An open Tuki wrapper among World Cup stickers"><img width="1200" height="1500" fetchpriority="high" draggable="false" src="/images/tuki-case/sticker-1200.webp" srcset="/images/tuki-case/sticker-640.webp 640w, /images/tuki-case/sticker-1200.webp 1200w" sizes="(max-width:700px) 92vw, 36vw" alt="An open Tuki wrapper among World Cup stickers"></a>
+<a class="zoom" href="/art/34-1200.webp" aria-label="Enlarge: Team Blanco with a white chocolate alfajor in cross section"><img width="1080" height="1350" loading="lazy" draggable="false" src="/art/34-1200.webp" srcset="/art/34-600.webp 600w, /art/34-1200.webp 1080w" sizes="(max-width:700px) 92vw, 36vw" alt="Team Blanco with a white chocolate alfajor in cross section"></a>
+<a class="zoom" href="/art/35-1200.webp" aria-label="Enlarge: Tuki wordmark surrounded by a pattern of wrappers"><img width="1081" height="1351" loading="lazy" draggable="false" src="/art/35-1200.webp" srcset="/art/35-600.webp 600w, /art/35-1200.webp 1081w" sizes="(max-width:700px) 92vw, 36vw" alt="Tuki wordmark surrounded by a pattern of wrappers"></a>
+<a class="zoom" href="/art/38-1200.webp" aria-label="Enlarge: Team Negro with a dark chocolate alfajor in cross section"><img width="1081" height="1351" loading="lazy" draggable="false" src="/art/38-1200.webp" srcset="/art/38-600.webp 600w, /art/38-1200.webp 1081w" sizes="(max-width:700px) 92vw, 36vw" alt="Team Negro with a dark chocolate alfajor in cross section"></a>
+<a class="zoom" href="/art/40-1200.webp" aria-label="Enlarge: Imposible esperar, a Tuki being unwrapped"><img width="1081" height="1351" loading="lazy" draggable="false" src="/art/40-1200.webp" srcset="/art/40-600.webp 600w, /art/40-1200.webp 1081w" sizes="(max-width:700px) 92vw, 36vw" alt="Imposible esperar, a Tuki being unwrapped"></a><a class="zoom" href="/art/41-1200.webp" aria-label="Enlarge: A shared mate and a Tuki"><img width="1080" height="1351" loading="lazy" draggable="false" src="/art/41-1200.webp" srcset="/art/41-600.webp 600w, /art/41-1200.webp 1080w" sizes="(max-width:700px) 92vw, 36vw" alt="A shared mate and a Tuki"></a><a class="zoom" href="/art/14-1200.webp" aria-label="Enlarge: White alfajor in the colours of Argentina"><img width="1200" height="1500" loading="lazy" draggable="false" src="/art/14-1200.webp" srcset="/art/14-600.webp 600w, /art/14-1200.webp 1200w" sizes="(max-width:700px) 92vw, 36vw" alt="White alfajor in the colours of Argentina"></a></div>
+<div class="byline light"><h2><a href="/tuki/">Tuki <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a></h2><p>Social campaigns &amp; video</p>
+<div class="edition"><span class="series"></span><div class="controls"><span class="count" aria-live="polite" aria-atomic="true"></span><button type="button" data-step="-1" aria-label="Previous selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button><button type="button" data-step="1" aria-label="Next selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button></div></div></div>
+</section>
 
-<div class="menu-scrim" id="menuScrim"></div>
-<nav class="mobile-menu" id="mobileMenu" aria-label="Menú de navegación móvil" aria-hidden="true">
-  <a href="#trabajo" data-press>Trabajo</a>
-  <a href="#proceso" data-press>Proceso</a>
-  <a href="#contacto" data-press>Contacto</a>
-  <div class="mm-status"><span class="status-dot" aria-hidden="true"></span> Con lugar para un proyecto más</div>
-</nav>
+<div class="twins light">
+<section id="alphacan">
+<h2><a href="/alphacan/">Alphacan <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a></h2>
+<p>Retail graphics &amp; social campaigns</p>
+<div class="street">
+<a class="zoom" href="/images/alphacan-case/facade-1440.webp" aria-label="Enlarge: Installed Alphacan storefront and signage"><img width="1135" height="1386" loading="lazy" draggable="false" src="/images/alphacan-case/facade-1440.webp" alt="Installed Alphacan storefront and signage"></a>
+<div><a class="zoom" href="/images/alphacan-case/banners-1440.webp" aria-label="Enlarge: Hanging banners with Alphacan campaign graphics"><img width="1440" height="1760" loading="lazy" draggable="false" src="/images/alphacan-case/banners-1440.webp" alt="Hanging banners with Alphacan campaign graphics"></a><a class="zoom" href="/images/alphacan-case/cover-1440.webp" aria-label="Enlarge: Opening slide of the social campaign about trust"><img width="1080" height="1350" loading="lazy" draggable="false" src="/images/alphacan-case/cover-1440.webp" alt="Opening slide of the social campaign about trust"></a></div>
+</div>
+</section>
+<section id="ewar">
+<h2><a href="/ewar/">Ewar <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a></h2>
+<p>Web design &amp; Framer development</p>
+<div class="deviceSet">
+<div class="desktop"><a href="https://www.ewar.com.ar/" target="_blank" rel="noopener" aria-label="Visit Ewar in a new tab"><i aria-hidden="true"></i>ewar.com.ar <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a><a class="zoom" href="/images/ewar-case/desktop.webp" aria-label="Enlarge: Ewar homepage at desktop width"><img width="1440" height="1000" loading="lazy" draggable="false" src="/images/ewar-case/desktop.webp" alt="Ewar homepage at desktop width"></a></div>
+<div class="phone"><a class="zoom" href="/images/ewar-case/mobile-applications.webp" aria-label="Enlarge: Ewar mobile site, decking applications"><img width="390" height="844" loading="lazy" draggable="false" src="/images/ewar-case/mobile-applications.webp" alt="Ewar mobile site, decking applications"></a></div>
+</div>
+</section></div>
+<section class="band light expo" id="mekano">
+<div class="projectTitle"><h2><a href="/mekano/">Mekano <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a></h2><div><h3>Exhibition &amp; graphic design</h3><p>Stand graphics and printed materials for Expo Construir.</p></div></div>
+<div class="layout">
+<figure><a class="zoom" href="/images/mekano-case/stand-1440.webp" aria-label="Enlarge: Mekano stand at Expo Construir with printed panels installed"><img width="1440" height="960" loading="lazy" draggable="false" src="/images/mekano-case/stand-1440.webp" alt="Mekano stand at Expo Construir with printed panels installed"></a><figcaption>Installed stand · Expo Construir <a class="zoom detailLink" href="/images/mekano-case/stand-detail.webp">View wall detail +<img width="778" height="902" hidden src="/images/mekano-case/stand-detail.webp" alt="Installed panels at eye level, including the yellow Mekano wall and screen"></a></figcaption></figure><figure><a class="zoom" href="/images/mekano-case/panels-option2.webp" aria-label="Enlarge: Complete Expo Construir panel artwork with yellow and black graphics around a scaffolding photograph"><img width="3200" height="668" loading="lazy" draggable="false" src="/images/mekano-case/panels-option2.webp" alt="Complete Expo Construir panel artwork with yellow and black graphics around a scaffolding photograph"></a><figcaption>Exhibition graphics · Full panel layout <button type="button" class="expand" hidden>Inspect panels +</button></figcaption></figure>
 
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero" style="padding-top:180px;">
-    <div class="hero-glow"></div>
-    <div class="wrap" style="position:relative; z-index:1;">
-      <div class="hero-eyebrow"><span class="rule"></span> Diseñador freelance multidisciplinario — Buenos Aires · Trabajo remoto</div>
-      <h1 class="hero-title">Una marca no vive<br>en <em>un solo lugar.</em></h1>
-      <p class="hero-sub">Trabajo con marcas y empresas que necesitan construir una identidad y llevarla con coherencia a cada punto de contacto. Puedo ocuparme del proyecto completo —branding, web, contenido, editorial, señalética y espacios comerciales— o desarrollar una identidad existente para hacerla crecer. Desde Buenos Aires, trabajo de forma remota con clientes de Argentina y del exterior.</p>
-      <div class="hero-meta">
-        <div><div class="num">08</div><div class="lbl">Marcas</div></div>
-        <div><div class="num">08</div><div class="lbl">Disciplinas</div></div>
-        <div><div class="num">AR</div><div class="lbl">Buenos Aires · Remoto</div></div>
-      </div>
-    </div>
-    <div class="hero-trail" id="heroTrail" aria-hidden="true"></div>
-  </section>
-
-  <!-- MARQUEE (decorative ticker — the disciplines it lists are already
-       exposed as real, readable text in the manifesto tags below) -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track" id="marquee">
-      <span><i>✦</i>UX/UI & Web<i>✦</i>Contenido para redes<i>✦</i>Señalética<i>✦</i>Stands de feria<i>✦</i>Editorial<i>✦</i>Contenido con IA<i>✦</i>Ilustración<i>✦</i>Fotografía & Video<i>✦</i></span>
-      <span><i>✦</i>UX/UI & Web<i>✦</i>Contenido para redes<i>✦</i>Señalética<i>✦</i>Stands de feria<i>✦</i>Editorial<i>✦</i>Contenido con IA<i>✦</i>Ilustración<i>✦</i>Fotografía & Video<i>✦</i></span>
-    </div>
-  </div>
-
-  <!-- MANIFESTO -->
-  <section class="manifesto">
-    <div class="wrap reveal">
-      <span class="section-num">001 — Manifiesto</span>
-      <blockquote>Una marca gana fuerza cuando la misma lógica guía cada punto de contacto. Por eso trabajo la identidad, la web, el contenido, la señalética y las piezas editoriales como partes de un mismo sistema: <b>una dirección clara, menos traspasos y mayor coherencia.</b></blockquote>
-      <div class="manifesto-tags">
-        <span class="chip tag">UX/UI & Diseño web</span>
-        <span class="chip tag">Contenido para redes</span>
-        <span class="chip tag">Contenido con IA</span>
-        <span class="chip tag">Señalética & espacial</span>
-        <span class="chip tag">Editorial / Flyers / Catálogos</span>
-        <span class="chip tag">Fotografía & retoque</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- FEATURED WORK -->
-  <section id="trabajo">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div><span class="section-num">002 — Trabajo seleccionado</span><h2 class="section-title">Proyectos <em>resueltos de punta a punta</em></h2></div>
-        <p class="section-note">Tres marcas, tres desafíos distintos y decisiones pensadas para cada contexto.</p>
-      </div>
-
-      <div class="work-grid">
-        <a href="#ewar" class="work-card reveal" data-press>
-          <div class="work-media"><span class="work-index">01 / Ewar</span><img loading="lazy" decoding="async" src="images/ewar-hero-facade.jpg" alt="Ewar — madera biosintética"></div>
-          <div class="work-info">
-            <span class="work-cat">Rediseño web · UX/UI</span>
-            <h3 class="work-title">Ewar</h3>
-            <p class="work-desc">Rediseñé el sitio completo para explicar con claridad qué hace Ewar, ordenar sus aplicaciones y llevar sus imágenes a un nivel visual coherente con la calidad del producto.</p>
-            <div class="work-services"><span class="chip chip--sm">UX/UI</span><span class="chip chip--sm">Diseño web</span><span class="chip chip--sm">Edición con IA</span></div>
-            <span class="work-link">Ver el proyecto →</span>
-          </div>
-        </a>
-
-        <a href="#tuki" class="work-card reverse reveal" data-press>
-          <div class="work-media"><span class="work-index">02 / Tuki</span><img loading="lazy" decoding="async" src="images/tuki-hero-crop.jpg" alt="Tuki — alfajores, imposible resistirse"></div>
-          <div class="work-info">
-            <span class="work-cat">Contenido para redes · Marca ya existente</span>
-            <h3 class="work-title">Tuki</h3>
-            <p class="work-desc">Planifico y produzco calendarios, reels e historias a partir de una identidad reconocible, combinando producto, humor y fechas relevantes con recursos de IA bajo dirección visual.</p>
-            <div class="work-services"><span class="chip chip--sm">Calendarios</span><span class="chip chip--sm">Reels & Historias</span><span class="chip chip--sm">Contenido con IA</span></div>
-            <span class="work-link">Ver el proyecto →</span>
-          </div>
-        </a>
-
-        <a href="#alphacan" class="work-card reveal" data-press>
-          <div class="work-media"><span class="work-index">03 / Alphacan</span><img loading="lazy" decoding="async" src="images/alphacan-post-hero.jpg" alt="Alphacan — posteo Día del Animal"></div>
-          <div class="work-info">
-            <span class="work-cat">Contenido pre-lanzamiento · Diseño espacial</span>
-            <h3 class="work-title">Alphacan</h3>
-            <p class="work-desc">Construí la presencia inicial de Alphacan en Instagram y llevé su identidad a la fachada de un local, con una misma dirección visual aplicada a ambos frentes.</p>
-            <div class="work-services"><span class="chip chip--sm">Contenido para redes</span><span class="chip chip--sm">Fachada</span><span class="chip chip--sm">Cartelería</span></div>
-            <span class="work-link">Ver el proyecto →</span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CASE STUDY: EWAR -->
-  <section class="case" id="ewar">
-    <div class="wrap">
-      <div class="case-top reveal">
-        <h2 class="case-heading">Ewar<br><em>la web que le faltaba</em></h2>
-        <dl class="case-meta-list">
-          <div><dt class="k">Rubro</dt><dd class="v">Materiales sustentables</dd></div>
-          <div><dt class="k">Rol</dt><dd class="v">Dirección y diseño UX/UI</dd></div>
-          <div><dt class="k">Extra</dt><dd class="v">Mejora fotográfica con IA</dd></div>
-          <div><dt class="k">Web</dt><dd class="v"><a href="https://www.ewar.com.ar/" target="_blank" rel="noopener">ewar.com.ar ↗</a></dd></div>
-        </dl>
-      </div>
-
-      <p class="case-brief reveal"><b>Ewar</b> transforma cáscara de arroz y plástico reciclado en madera biosintética: por cada 2 m² de material, reutiliza 15 kg de plástico. Rediseñé el sitio completo para que esa propuesta se entendiera desde el primer recorrido. Organicé la información en una secuencia clara —qué es el material, dónde se aplica y cómo avanzar—, definí una jerarquía visual sobria para darle protagonismo a los productos y unifiqué las fotografías con retoque e IA para mantener consistencia en todas las secciones.</p>
-
-      <div class="case-gallery reveal">
-        <img loading="lazy" decoding="async" class="g-span-4" src="images/ewar-hero-facade.jpg" alt="Sitio web de Ewar, vista de escritorio">
-        <img loading="lazy" decoding="async" class="g-span-2" src="images/ewar-site-devices.jpg" alt="Sitio web de Ewar en laptop y celular">
-        <img loading="lazy" decoding="async" class="g-span-3" src="images/ewar-site-detail.jpg" alt="Detalle del home de Ewar">
-        <img loading="lazy" decoding="async" class="g-span-3" src="images/ewar-site-monitor.jpg" alt="Sitio web de Ewar en laptop, sección Aplicaciones">
-      </div>
-
-      <p class="case-quote reveal">Tuve autonomía para definir la estructura, la dirección visual y el tratamiento de las imágenes. Presenté cada avance junto con el criterio detrás de las decisiones y ajusté el proyecto hasta construir una experiencia clara, coherente y lista para publicar.</p>
-    </div>
-  </section>
-
-  <!-- CASE STUDY: TUKI -->
-  <section class="case" id="tuki" style="background:var(--bg-soft);">
-    <div class="wrap">
-      <div class="case-top reveal">
-        <h2 class="case-heading">Tuki<br><em>y arrancás</em></h2>
-        <dl class="case-meta-list">
-          <div><dt class="k">Rubro</dt><dd class="v">Alfajores / Consumo masivo</dd></div>
-          <div><dt class="k">Rol</dt><dd class="v">Contenido para redes — calendarios</dd></div>
-          <div><dt class="k">Identidad</dt><dd class="v">Sistema de marca existente</dd></div>
-        </dl>
-      </div>
-
-      <p class="case-brief reveal">La identidad de <b>Tuki</b> ya contaba con un sistema reconocible: tipografía burbuja, violeta y amarillo, personaje y packaging. A partir de esa base, planifico cada calendario según objetivos, fechas relevantes y formatos. Combino producto, humor, cultura popular y momentos de consumo para que cada tanda tenga variedad y conserve el tono de la marca. También dirijo reels e historias y uso IA para ampliar las posibilidades de las fotografías de estudio, manteniendo fieles la forma, la textura y el aspecto del producto.</p>
-
-      <div class="case-gallery reveal">
-        <img loading="lazy" decoding="async" class="g-ig" src="images/tuki-hero-product.jpg" alt="Posteo Tuki — imposible resistirse">
-        <img loading="lazy" decoding="async" class="g-ig" src="images/tuki-mundial-box.jpg" alt="Posteo Tuki — arrancó el Mundial">
-        <img loading="lazy" decoding="async" class="g-span-2" src="images/tuki-figurita.jpg" alt="Posteo Tuki — la figurita más difícil del álbum">
-        <img loading="lazy" decoding="async" class="g-span-2" src="images/tuki-gracias-argentina.jpg" alt="Posteo Tuki — gracias Argentina">
-        <img loading="lazy" decoding="async" class="g-span-2" src="images/tuki-parcial-hoy.jpg" alt="Posteo Tuki — parcial hoy">
-      </div>
-
-      <div class="case-system reveal">
-        <div class="system-block">
-          <div class="k">Una paleta que hace reconocible a Tuki</div>
-          <div class="palette-row">
-            <div class="swatch" style="background:#6a3f9e;"><span>#6A3F9E</span></div>
-            <div class="swatch" style="background:#f4c430;"><span>#F4C430</span></div>
-            <div class="swatch" style="background:#3c2a1e;"><span>#3C2A1E</span></div>
-            <div class="swatch" style="background:#fdfaf3;"><span>#FDFAF3</span></div>
-          </div>
-          <p style="font-size:14px; color:var(--muted); line-height:1.6; margin-top:14px;">Mantengo constantes el violeta, el amarillo, el marrón y el crema para que cada pieza se reconozca como Tuki incluso antes de ver el nombre o el packaging.</p>
-        </div>
-        <div class="system-block">
-          <div class="k">Una base, múltiples escenas</div>
-          <p style="font-size:15px; color:var(--muted); line-height:1.7;">Parto de fotografías de estudio y desarrollo nuevas escenas, encuadres y situaciones con IA. Cada extensión conserva las proporciones, la cobertura de chocolate y la textura del alfajor para que todas las piezas mantengan credibilidad visual.</p>
-        </div>
-      </div>
-
-      <p class="case-quote reveal">Cada calendario equilibra piezas de producto, contenidos oportunos y formatos participativos. Así, Tuki puede cambiar de tema y de ritmo durante el año mientras conserva una voz y una identidad visual reconocibles.</p>
-    </div>
-  </section>
-
-  <!-- CASE STUDY: ALPHACAN -->
-  <section class="case" id="alphacan">
-    <div class="wrap">
-      <div class="case-top reveal">
-        <h2 class="case-heading">Alphacan<br><em>antes del lanzamiento</em></h2>
-        <dl class="case-meta-list">
-          <div><dt class="k">Rubro</dt><dd class="v">Nutrición para mascotas</dd></div>
-          <div><dt class="k">Rol</dt><dd class="v">Contenido pre-lanzamiento + fachada</dd></div>
-          <div><dt class="k">Identidad</dt><dd class="v">Definida por la agencia</dd></div>
-        </dl>
-      </div>
-
-      <p class="case-brief reveal"><b>Alphacan</b> estaba preparando su lanzamiento cuando tomé el proyecto. A partir del packaging y del manual de marca, construí el contenido inicial de Instagram y diseñé la fachada temática de un local. En redes, prioricé una imagen premium y segura, alternando producto, información y situaciones cotidianas para darle profundidad a la marca. En el local, trasladé el azul, el dorado y la tipografía serif a escalas y soportes capaces de ordenar la fachada, la vidriera y la exhibición.</p>
-
-      <p class="case-brief reveal" style="margin-top:-56px; font-size:15px; color:var(--muted);">Un mismo sistema aplicado a dos objetivos: construir reconocimiento en redes y convertir el local en una experiencia de marca. Los dos frentes se presentan por separado.</p>
-
-      <div class="section-num" style="margin-bottom:24px;">Capítulo 1 — Sistema de contenido para el lanzamiento</div>
-      <div class="case-gallery reveal">
-        <img loading="lazy" decoding="async" class="g-ig" src="images/alphacan-post-01.jpg" alt="Posteo Alphacan — hoy y siempre, el más fiel">
-        <img loading="lazy" decoding="async" class="g-ig" src="images/alphacan-post-02.jpg" alt="Posteo Alphacan — la figurita más difícil del álbum">
-        <img loading="lazy" decoding="async" class="g-ig" src="images/alphacan-product-hero.jpg" alt="Producto Alphacan, foto de estudio">
-        <img loading="lazy" decoding="async" class="g-ig" src="images/alphacan-mate.jpg" alt="Pieza de contenido Alphacan — mate de marca">
-      </div>
-
-      <div class="section-num" style="margin:56px 0 24px;">Capítulo 2 — Diseño de fachada temática</div>
-      <div class="case-gallery reveal">
-        <img loading="lazy" decoding="async" class="g-span-4" src="images/alphacan-window.jpg" alt="Vidriera del local Alphacan">
-        <img loading="lazy" decoding="async" class="g-span-2" src="images/alphacan-hero-facade.jpg" alt="Fachada del local temático Alphacan">
-        <img loading="lazy" decoding="async" class="g-span-4" src="images/alphacan-stand-mockup.jpg" alt="Diseño de exhibidor de producto Alphacan">
-        <img loading="lazy" decoding="async" class="g-span-2" src="images/alphacan-facade-02.jpg" alt="Fachada local Alphacan, otra vista">
-      </div>
-
-      <div class="case-system reveal">
-        <div class="system-block">
-          <div class="k">La misma paleta, en cualquier formato</div>
-          <div class="palette-row">
-            <div class="swatch" style="background:#1b3a6b;"><span>#1B3A6B</span></div>
-            <div class="swatch" style="background:#b8933f;"><span>#B8933F</span></div>
-            <div class="swatch" style="background:#f5f0e6;"><span>#F5F0E6</span></div>
-            <div class="swatch" style="background:#1a1a1a;"><span>#1A1A1A</span></div>
-          </div>
-          <p style="font-size:14px; color:var(--muted); line-height:1.6; margin-top:14px;">Usé el azul profundo como base de confianza, el dorado para jerarquías y acentos, y la tipografía serif para reforzar el posicionamiento premium. La misma lógica organiza las piezas de contenido, la cartelería y la comunicación del local.</p>
-        </div>
-        <div class="system-block">
-          <div class="k">Construir reconocimiento antes del lanzamiento</div>
-          <p style="font-size:15px; color:var(--muted); line-height:1.7;">El contenido se organizó para que la audiencia pudiera reconocer el universo de Alphacan desde sus primeras publicaciones. El packaging funcionó como ancla visual y el manual de marca permitió desarrollar escenas, mensajes y aplicaciones consistentes alrededor del producto.</p>
-        </div>
-      </div>
-
-      <p class="case-quote reveal">El resultado fue una presencia inicial coherente: Instagram estableció el tono y el universo visual, mientras que la fachada convirtió ese sistema en una experiencia clara y reconocible desde la calle.</p>
-    </div>
-  </section>
-
-  <!-- SECONDARY GRID -->
-  <section id="mas-sistemas" style="padding-bottom:100px;">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div><span class="section-num">003 — Más trabajo</span><h2 class="section-title">Más proyectos, <em>otros alcances</em></h2></div>
-        <p class="section-note">Cada proyecto responde a un alcance concreto y también incluye criterio, desarrollo y ejecución.</p>
-      </div>
-      <p class="drag-hint" aria-hidden="true"><span>↔</span> Arrastrá para explorar</p>
-    </div>
-    <div class="drag-gallery reveal" id="dragGallery" tabindex="0" role="region" aria-label="Galería de otros proyectos — arrastrá o usá las flechas para navegar">
-      <div class="drag-track" id="dragTrack">
-        <a href="mitre.html" class="more-item" data-press><img loading="lazy" decoding="async" src="images/mitre-01.jpg" alt="Logotipo de Grupo Mitre sobre una obra con maquinaria de demolición"><div class="more-label"><div class="t">Grupo Mitre</div><div class="s">Ploteo de maquinaria · Gráfica de obra</div></div></a>
-        <a href="mekano.html" class="more-item" data-press><img loading="lazy" decoding="async" src="images/mekano-01.jpg" alt="Logotipo de Mekano sobre un edificio cubierto por andamios"><div class="more-label"><div class="t">Mekano</div><div class="s">Contenido mensual · Stand Expo Construir</div></div></a>
-        <a href="linde.html" class="more-item" data-press><img loading="lazy" decoding="async" src="images/linde-01.jpg" alt="Logotipo blanco de Linde sobre fondo azul"><div class="more-label"><div class="t">Linde</div><div class="s">Edición de displays web</div></div></a>
-        <a href="drakon.html" class="more-item" data-press><img loading="lazy" decoding="async" src="images/drakon-01.jpg" alt="Logotipo de Drakon sobre una máquina de demolición en una cantera"><div class="more-label"><div class="t">Drakon</div><div class="s">Flyers · Web nueva (en curso)</div></div></a>
-        <a href="kiri.html" class="more-item" data-press><img loading="lazy" decoding="async" src="images/kiri-01.jpg" alt="Logotipo de KIRI Agency con una ilustración floral violeta"><div class="more-label"><div class="t">KIRI</div><div class="s">Contenido · Calendarios mensuales</div></div></a>
-        <a href="soulheat.html" class="more-item" data-press><img loading="lazy" decoding="async" src="images/soulheat-01.jpg" alt="Logotipo de Soulheat sobre un equipo de cocina profesional encendido"><div class="more-label"><div class="t">Soulheat</div><div class="s">Edición con IA · Catálogos</div></div></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section id="proceso" style="border-top:1px solid var(--line);">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <div><span class="section-num">004 — Cómo trabajo</span><h2 class="section-title">Cómo <em>lo hago, en serio</em></h2></div>
-      </div>
-
-      <div class="process-grid">
-        <div class="process-media reveal">
-          <video src="images/ewar-render.mp4" poster="images/ewar-render-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video>
-        </div>
-        <div class="process-steps reveal">
-          <div class="pstep">
-            <div class="n">01</div>
-            <div><h3>Primero entiendo, después dibujo</h3><p>Antes de diseñar, identifico la lógica de la marca: qué comunica, qué elementos la hacen reconocible y qué reglas conviene preservar. Ese análisis permite que cada nueva pieza se integre al sistema y responda al objetivo del proyecto.</p></div>
-          </div>
-          <div class="pstep">
-            <div class="n">02</div>
-            <div><h3>Un proceso claro de principio a fin</h3><p>Organizo cada proyecto en etapas, con objetivos, entregables y momentos de revisión definidos. Esto permite seguir el avance, comparar alternativas y tomar decisiones con contexto antes de cerrar cada instancia.</p></div>
-          </div>
-          <div class="pstep">
-            <div class="n">03</div>
-            <div><h3>IA con criterio y control de calidad</h3><p>Integro IA cuando puede ampliar una imagen, generar variaciones o mejorar la producción de contenido. Cada resultado se ajusta y revisa para conservar la identidad, la calidad visual y la credibilidad del producto.</p></div>
-          </div>
-          <div class="pstep">
-            <div class="n">04</div>
-            <div><h3>Lo pruebo en el lugar real</h3><p>En señalética, fachadas y stands, proyecto sobre medidas y fotografías del espacio. Esto permite revisar escala, recorridos, distancias de lectura y relación con la arquitectura antes de preparar los archivos de producción.</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="contact" id="contacto">
-    <div class="wrap">
-      <span class="section-num">005 — Contacto</span>
-      <h2 class="contact-title">Escribime, y<br><em>arrancamos.</em></h2>
-      <p style="max-width:420px; margin:0 auto; font-size:15px; line-height:1.6; color:var(--muted);">Contame qué necesitás resolver. Puedo ocuparme de un proyecto completo o sumarme a una etapa puntual dentro de una identidad ya definida.</p>
-      <a class="contact-email" href="mailto:emilio.damonte28@gmail.com" data-press style="margin-top:32px;">emilio.damonte28@gmail.com ↗</a>
-      <div class="contact-socials">
-        <a href="https://www.instagram.com/emidamonte_/" target="_blank" rel="noopener" data-press>Instagram</a>
-        <a href="https://www.linkedin.com/in/emilio-damonte-187219155" target="_blank" rel="noopener" data-press>LinkedIn</a>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="wrap" style="display:flex; justify-content:space-between; width:100%; flex-wrap:wrap; gap:10px;">
-      <span>© 2026 Emilio Damonte — diseño & contenido</span>
-      <span>Buenos Aires, Argentina</span>
-    </div>
-  </footer>
-
+<figure><a class="zoom" href="/images/mekano-case/brochure-mockup-1440.webp" aria-label="Enlarge: Folded Mekano product brochure mockup"><img width="1440" height="960" loading="lazy" draggable="false" src="/images/mekano-case/brochure-mockup-1440.webp" alt="Folded Mekano product brochure mockup"><span>View brochure mockup +</span></a><figcaption>Brochure · Mockup</figcaption></figure></div></section><section class="band more" id="more-work">
+<div class="directory"><h2>More work</h2><div class="pick" role="group" aria-label="Preview a project"><button aria-controls="look-drakon" data-key="drakon" aria-pressed="true">Drakon<span aria-hidden="true">→</span></button><button aria-controls="look-kiri" data-key="kiri" aria-pressed="false">Kiri Agency<span aria-hidden="true">→</span></button><button aria-controls="look-soulheat" data-key="soulheat" aria-pressed="false">Soulheat<span aria-hidden="true">→</span></button><button aria-controls="look-linde" data-key="linde" aria-pressed="false">Linde<span aria-hidden="true">→</span></button><button aria-controls="look-mitre" data-key="mitre" aria-pressed="false">Grupo Mitre<span aria-hidden="true">→</span></button></div></div>
+<div class="samples"><div id="look-drakon" class="look drakon" ><div class="rail collection"><div class="plates sequence"><a class="zoom" href="/images/drakon-case/home-1500.webp" aria-label="Enlarge: Drakon desktop homepage with the electric excavator"><img width="640" height="546" loading="lazy" draggable="false" src="/images/drakon-case/home-640.webp" alt="Drakon desktop homepage with the electric excavator"></a><a class="zoom" href="/images/drakon-case/phone-390.webp" aria-label="Enlarge: Drakon mobile homepage"><img width="390" height="844" loading="lazy" draggable="false" src="/images/drakon-case/phone-390.webp" alt="Drakon mobile homepage"></a><a class="zoom" href="/images/drakon-case/electric-1800.webp" aria-label="Enlarge: Drakon flyer for electric construction equipment"><img width="640" height="905" loading="lazy" draggable="false" src="/images/drakon-case/electric-640.webp" alt="Drakon flyer for electric construction equipment"></a></div><div class="controls"><span class="count" aria-live="polite" aria-atomic="true"></span><button type="button" data-step="-1" aria-label="Previous selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button><button type="button" data-step="1" aria-label="Next selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button></div></div><a href="/drakon/">Drakon <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg><span>Framer development &amp; product graphics</span></a></div>
+<div id="look-kiri" class="look kiri" hidden><div class="rail collection"><div class="plates sequence"><a class="zoom" href="/images/kiri-case/home-1500.webp" aria-label="Enlarge: Kiri Agency website, homepage"><img width="640" height="407" loading="lazy" draggable="false" src="/images/kiri-case/home-640.webp" alt="Kiri Agency website, homepage"></a><a class="zoom" href="/images/kiri-case/signs-1800.webp" aria-label="Enlarge: Agency campaign built around illustrated directional signs"><img width="640" height="800" loading="lazy" draggable="false" src="/images/kiri-case/signs-640.webp" alt="Agency campaign built around illustrated directional signs"></a><a class="zoom" href="/images/kiri-case/slide4-1800.webp" aria-label="Enlarge: Fourth slide of Kiri’s brand direction carousel"><img width="640" height="800" loading="lazy" draggable="false" src="/images/kiri-case/slide4-640.webp" alt="Fourth slide of Kiri’s brand direction carousel"></a></div><div class="controls"><span class="count" aria-live="polite" aria-atomic="true"></span><button type="button" data-step="-1" aria-label="Previous selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button><button type="button" data-step="1" aria-label="Next selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button></div></div><a href="/kiri/">Kiri Agency <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg><span>Web design &amp; digital campaigns</span></a></div>
+<div id="look-soulheat" class="look soulheat" hidden><div class="rail collection"><div class="plates sequence"><a class="zoom" href="/images/soulheat-case/flame-1224.webp" aria-label="Enlarge: Blue flame on a Soulheat kitchen range"><img width="640" height="1129" loading="lazy" draggable="false" src="/images/soulheat-case/flame-640.webp" alt="Blue flame on a Soulheat kitchen range"></a><a class="zoom" href="/images/soulheat-case/chef-1224.webp" aria-label="Enlarge: A chef in a professional kitchen"><img width="640" height="1129" loading="lazy" draggable="false" src="/images/soulheat-case/chef-640.webp" alt="A chef in a professional kitchen"></a><a class="zoom" href="/images/soulheat-case/range-1800.webp" aria-label="Enlarge: Technical specifications for the H420 gas range"><img width="640" height="716" loading="lazy" draggable="false" src="/images/soulheat-case/range-640.webp" alt="Technical specifications for the H420 gas range"></a></div><div class="controls"><span class="count" aria-live="polite" aria-atomic="true"></span><button type="button" data-step="-1" aria-label="Previous selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button><button type="button" data-step="1" aria-label="Next selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button></div></div><a href="/soulheat/">Soulheat <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg><span>Photo retouching &amp; technical design</span></a></div>
+<div id="look-linde" class="look linde" hidden><div class="rail collection"><div class="plates sequence"><a class="zoom" href="/images/linde-case/grapes-1268.webp" aria-label="Enlarge: Linde advertising for the grape harvest"><img width="640" height="535" loading="lazy" draggable="false" src="/images/linde-case/grapes-640.webp" alt="Linde advertising for the grape harvest"></a><a class="zoom" href="/images/linde-case/tall-684.webp" aria-label="Enlarge: Vertical Linde banner promoting nitrogen for winemaking"><img width="640" height="2356" loading="lazy" draggable="false" src="/images/linde-case/tall-640.webp" alt="Vertical Linde banner promoting nitrogen for winemaking"></a></div><div class="controls"><span class="count" aria-live="polite" aria-atomic="true"></span><button type="button" data-step="-1" aria-label="Previous selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button><button type="button" data-step="1" aria-label="Next selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button></div></div><a href="/linde/">Linde <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg><span>Advertising &amp; campaign adaptations</span></a></div>
+<div id="look-mitre" class="look mitre" hidden><div class="rail collection"><div class="plates sequence"><a class="zoom" href="/images/mitre-case/container-1448.webp" aria-label="Enlarge: Applied graphics on a Grupo Mitre container"><img width="640" height="480" loading="lazy" draggable="false" src="/images/mitre-case/container-640.webp" alt="Applied graphics on a Grupo Mitre container"></a><a class="zoom" href="/images/mitre-case/brokk-1800.webp" aria-label="Enlarge: Brand graphics on the Brokk demolition robot"><img width="640" height="480" loading="lazy" draggable="false" src="/images/mitre-case/brokk-640.webp" alt="Brand graphics on the Brokk demolition robot"></a></div><div class="controls"><span class="count" aria-live="polite" aria-atomic="true"></span><button type="button" data-step="-1" aria-label="Previous selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button><button type="button" data-step="1" aria-label="Next selection"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button></div></div><a href="/mitre/">Grupo Mitre <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg><span>Vehicle &amp; container graphics</span></a></div></div>
+</section><section class="chapter split" id="about"><h2>About me</h2>
+<div class="bio"><p>I’m Emilio, a designer in Buenos Aires. I work across campaigns, websites and physical spaces.</p>
+<p>At Kiri Agency, I plan social content, build sites in Framer and design graphics for exhibitions. I’m open to remote roles with international creative and marketing teams.</p>
+<div class="facts"><div><h3>Experience</h3>
+<dl><dt>Kiri Agency · 2026 — Present</dt><dd>Graphic &amp; Multimedia Designer</dd>
+<dt>Warner Bros. Entertainment · 2024 — 2026</dt><dd>Exhibition &amp; Promotional Logistics Coordinator</dd>
+<dt>Majo Giacoy Law Firm · 2024 — 2026</dt><dd>Community Manager</dd></dl></div>
+<div><h3>Education</h3><p>Degree in Design, Universidad de Palermo · 2025</p>
+<h3>Tools</h3><p>Figma, Framer, Adobe Creative Cloud, HTML/CSS and generative AI for image production.</p><div id="resume"><a href="/downloads/Emilio-Damonte-CV-EN.pdf" download>Résumé <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1v16m-7-7 7 7 7-7M3 22h18"/></svg></a></div></div></div></div></section><dialog aria-label="Artwork viewer"><div class="tools"><button class="close" autofocus>Close ×</button><button class="scale" aria-pressed="false">Zoom in</button><div class="controls"><span class="count" aria-live="polite" aria-atomic="true"></span><button type="button" data-step="-1" aria-label="Previous image"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button><button type="button" data-step="1" aria-label="Next image"><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M2 12h31M23 2l10 10-10 10"/></svg></button></div></div><div class="viewer" tabindex="0" aria-label="Artwork"></div><p class="description"></p></dialog>
 </main>
-
-<div class="hover-tag" id="hoverTag">Ver proyecto</div>
-
-<script src="main.js?v=3"></script>
+<footer id="contact"><h2>Get in touch</h2><button hidden id="copy" type="button" aria-live="polite">Copy email</button><a class="email" href="mailto:emilio.damonte28@gmail.com">emilio.damonte28@gmail.com <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a>
+<div class="social"><a href="https://www.linkedin.com/in/emiliodamonte">LinkedIn <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a><a href="https://www.instagram.com/emidamonte_/">Instagram <svg aria-hidden="true" viewBox="0 0 24 24" class="arrow"><path d="M4 20 20 4M4 4h16v16"/></svg></a><a href="#top">Back to top <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 23V2M3 11l9-9 9 9"/></svg></a></div></footer>
 
 </body>
 </html>

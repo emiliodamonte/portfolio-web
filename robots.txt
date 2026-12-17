@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://emiliodamonte-portfolio.netlify.app/sitemap.xml
